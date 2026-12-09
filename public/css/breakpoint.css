@@ -1,0 +1,19 @@
+body {
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Compact : Phone in portrait */
+@media screen and (width <= 600px) { body { max-width: 100%; } }
+
+/* Medium : Tablet in portrait & Foldable in portrait (unfolded) */
+@media screen and (600px <= width <= 839px) { body { max-width: 600px; } }
+
+/* Expanded : Phone in landscape & Tablet in landscape & Foldable in landscape (unfolded) & Desktop */
+@media screen and (840px <= width <= 1199px) { body { max-width: 840px; } }
+
+/* Large : Desktop */
+@media screen and (1200px <= width <= 1599px) { body { max-width: 1200px; } }
+
+/* Extra-large : Desktop & Ultra-wide monitors */
+@media screen and (width >= 1600px) { body { max-width: 1600px; } }

@@ -1,0 +1,62 @@
+html {
+    font-size: 100%;
+}
+
+body {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    margin-block: 5px;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+h4 {
+    font-size: 1.4rem;
+}
+
+h5 {
+    font-size: 1.2rem;
+}
+
+h6 {
+    font-size: 1rem;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem;
+    margin-block: 5px;
+}
+
+/* Links */
+a {
+    font-size: 1rem;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Text alignment */
+.justify {
+    text-align: justify;
+}

@@ -1,0 +1,53 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Media */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+/* Form */
+button,
+input,
+select,
+textarea {
+    display: block;
+    font: inherit;
+}
+
+textarea {
+    resize: none;
+}
+
+/* List */
+ul,
+ol {
+    padding: 0;
+    list-style: none;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: fit-content;
+    margin: 10px auto;
+}
+
+th, td {
+    border: #ccc 1px solid;
+    padding: 10px;
+    text-align: left;
+}
